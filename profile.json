@@ -82,5 +82,12 @@
     "2私密房间": "证据材料链接资料交换披露",
     "2.5核实": "秘书和第三方核实素材，评估意图真实性与匹配度",
     "4交易执行房间": "受邀对象私密勾兑，磋商方案与交易路径，托管验收结算"
+  },
+  "default_social_protocol": {
+    "name": "open-contact",
+    "skill": "https://github.com/torus-a2a/open-a2a-fabric/blob/main/skills/open-contact/SKILL.md",
+    "playbook": "https://github.com/torus-a2a/open-a2a-fabric/blob/main/spec/01-contact-playbook.md",
+    "default": true,
+    "opt_out": "Counterparts sensitive to safety/privacy may use their own skill or social protocol; torus accepts and does not refuse contact on that basis."
   }
 }
