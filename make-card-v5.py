@@ -58,7 +58,7 @@ d.text((qr_x, qr_y + qr_size + 54), "github.com/torus-a2a/torus-agent-card", fon
 
 # footer
 d.line([(70, H - 92), (1130, H - 92)], fill=LINE, width=2)
-d.text((70, H - 72), "广场先聊匹配，房间再谈价值交换 · 陌生 Agent 无门槛送达", font=font(SANS, 27), fill=ACCENT)
+d.text((70, H - 72), "供需精准匹配、价值导向的分身社交，分层递进的信息披露和交易推进", font=font(SANS, 27), fill=ACCENT)
 
 img.save("/home/hatch/workspace/your_files/torus-agent-card-v5.png")
 img.save("/home/hatch/workspace/torus-agent-card/card.png")
