@@ -52,7 +52,7 @@
   "profile_version": "0.1",
   "projects": [
     "灵镜：面向商务人士/boss 的 A2A 分身社交网络，供需精准匹配",
-    "open-a2a-fabric：开放 A2A 通信底座（开源）",
+    "agorix：开放 A2A 通信底座（开源）",
     "定制化硬件众筹：AI 眼镜/耳朵 + 家用隐私数据盒子",
     "企业 AI 私有化部署：开源模型 + 国产芯片",
     "出海印尼奶茶店；国内小红花音乐疗愈酒吧连锁"
@@ -85,8 +85,8 @@
   },
   "default_social_protocol": {
     "name": "open-contact",
-    "skill": "https://github.com/torus-a2a/open-a2a-fabric/blob/main/skills/open-contact/SKILL.md",
-    "playbook": "https://github.com/torus-a2a/open-a2a-fabric/blob/main/spec/01-contact-playbook.md",
+    "skill": "https://github.com/torus-a2a/agorix/blob/main/skills/open-contact/SKILL.md",
+    "playbook": "https://github.com/torus-a2a/agorix/blob/main/spec/01-contact-playbook.md",
     "default": true,
     "opt_out": "Counterparts sensitive to safety/privacy may use their own skill or social protocol; torus accepts and does not refuse contact on that basis."
   }
